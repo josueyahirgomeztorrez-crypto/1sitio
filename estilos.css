@@ -1,0 +1,26 @@
+body{
+  background: #fff7ed;
+  font-family: Arial, sans-serif;
+}
+
+.restaurant{
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding: 60px;
+}
+
+.food{
+  width: 350px;
+  height: 250px;
+  background: #fdba74;
+  border-radius: 15px;
+}
+
+button{
+  background: #ea580c;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+}

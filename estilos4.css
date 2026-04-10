@@ -1,0 +1,24 @@
+body{
+  background: #fff1f2;
+  font-family: Arial, sans-serif;
+}
+
+.shop{
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+  padding: 40px;
+}
+
+.main{
+  background: #f9a8d4;
+  padding: 40px;
+  border-radius: 15px;
+  color: white;
+}
+
+.item{
+  background: #fce7f3;
+  padding: 30px;
+  border-radius: 12px;
+}

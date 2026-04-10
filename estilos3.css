@@ -1,0 +1,17 @@
+   body{
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+
+    .info{
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .img{
+      width: 150px;
+      height: 150px;
+      background: lightblue;
+      border-radius: 8px;
+    }
